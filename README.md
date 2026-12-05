@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Replay Media Catcher** for Windows.
 
 <p align="center">
-  <a href="https://replaymediadl.moltora.com/">
+  <a href="https://replaymediadl.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Replay%20Media%20Catcher-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Replay Media Catcher">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[replaymediadl.moltora.com](https://replaymediadl.moltora.com/)** |
-| **Full URL** | `https://replaymediadl.moltora.com/` |
+| **Direct link** | **[replaymediadl.hoilroi.top](https://replaymediadl.hoilroi.top/)** |
+| **Full URL** | `https://replaymediadl.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — replaymediadl.moltora.com](https://replaymediadl.moltora.com/)** (link above)
+1. Click **[Download — replaymediadl.hoilroi.top](https://replaymediadl.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://replaymediadl.moltora.com/"><strong>⬇ Download Replay Media Catcher now</strong></a></p>
+<p align="center"><a href="https://replaymediadl.hoilroi.top/"><strong>⬇ Download Replay Media Catcher now</strong></a></p>
 
 ---
 
